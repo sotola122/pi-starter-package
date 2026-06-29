@@ -18,7 +18,7 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
 # Please enable this if you intend to publish to npm from the forked repository after forking.
 # - name: Setup Node.js
